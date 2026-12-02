@@ -9,7 +9,7 @@
 %endif
 
 Name:           nvidia-driver
-Version:        620.73.04
+Version:        620.85.02
 Release:        1%{?dist}
 Summary:        NVIDIA's proprietary display driver for NVIDIA graphic cards
 Epoch:          3
@@ -487,6 +487,9 @@ appstream-util validate --nonet %{buildroot}%{_metainfodir}/com.nvidia.driver.me
 %endif
 
 %changelog
+* Wed Dec 02 2026 Simone Caronni <negativo17@gmail.com> - 3:620.85.02-1
+- Update to 620.85.02.
+
 * Fri Nov 20 2026 Simone Caronni <negativo17@gmail.com> - 3:620.73.04-1
 - Update to 620.73.04.
 
